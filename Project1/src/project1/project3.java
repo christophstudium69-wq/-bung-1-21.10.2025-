@@ -2,7 +2,7 @@ package project1;
 
 public class project3 {
 	public static void main(String[] args) {
-		int x = 10, y = 15;
+		int x = 4, y = 8;
 		x = x + y;
 				
 				System.out.println(x);

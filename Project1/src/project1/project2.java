@@ -10,5 +10,8 @@ public class project2 {
 		System.out.println(J);
 		System.out.println();
 		
+		J = i + 10;
+		System.out.println(i);
+		System.out.println(J);
 	}
 }
